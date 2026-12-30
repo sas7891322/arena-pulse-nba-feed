@@ -1,13 +1,201 @@
 {
   "schema": "arena-pulse-nba-feed-v1",
   "source": "BALLDONTLIE",
-  "observedAt": "2026-12-30T11:11:51.703Z",
+  "observedAt": "2026-12-30T23:10:25.956Z",
   "snapshots": [
     {
       "schemaVersion": 1,
       "source": "bdl-nba",
+      "date": "2027-01-01",
+      "syncedAt": "2026-12-30T23:10:25.956Z",
+      "events": [
+        {
+          "id": "bdl-nba:21718397",
+          "source": "bdl-nba",
+          "externalId": "21718397",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "夏洛特黃蜂",
+          "away": "聖安東尼奧馬刺",
+          "homeId": "nba-team-CHA",
+          "awayId": "nba-team-SAS",
+          "startAt": "2026-12-31T18:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "02:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718398",
+          "source": "bdl-nba",
+          "externalId": "21718398",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "亞特蘭大老鷹",
+          "away": "密爾瓦基公鹿",
+          "homeId": "nba-team-ATL",
+          "awayId": "nba-team-MIL",
+          "startAt": "2026-12-31T20:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "04:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718399",
+          "source": "bdl-nba",
+          "externalId": "21718399",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "克里夫蘭騎士",
+          "away": "洛杉磯快艇",
+          "homeId": "nba-team-CLE",
+          "awayId": "nba-team-LAC",
+          "startAt": "2026-12-31T20:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "04:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718400",
+          "source": "bdl-nba",
+          "externalId": "21718400",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "印第安那溜馬",
+          "away": "奧蘭多魔術",
+          "homeId": "nba-team-IND",
+          "awayId": "nba-team-ORL",
+          "startAt": "2026-12-31T20:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "04:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718401",
+          "source": "bdl-nba",
+          "externalId": "21718401",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "明尼蘇達灰狼",
+          "away": "丹佛金塊",
+          "homeId": "nba-team-MIN",
+          "awayId": "nba-team-DEN",
+          "startAt": "2026-12-31T21:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "05:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718402",
+          "source": "bdl-nba",
+          "externalId": "21718402",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "沙加緬度國王",
+          "away": "布魯克林籃網",
+          "homeId": "nba-team-SAC",
+          "awayId": "nba-team-BKN",
+          "startAt": "2026-12-31T23:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "07:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718403",
+          "source": "bdl-nba",
+          "externalId": "21718403",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "紐奧良鵜鶘",
+          "away": "洛杉磯湖人",
+          "homeId": "nba-team-NOP",
+          "awayId": "nba-team-LAL",
+          "startAt": "2027-01-01T01:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "09:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718404",
+          "source": "bdl-nba",
+          "externalId": "21718404",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "奧克拉荷馬雷霆",
+          "away": "邁阿密熱火",
+          "homeId": "nba-team-OKC",
+          "awayId": "nba-team-MIA",
+          "startAt": "2027-01-01T01:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "09:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        },
+        {
+          "id": "bdl-nba:21718406",
+          "source": "bdl-nba",
+          "externalId": "21718406",
+          "sport": "basketball",
+          "league": "NBA",
+          "home": "鳳凰城太陽",
+          "away": "紐約尼克",
+          "homeId": "nba-team-PHX",
+          "awayId": "nba-team-NYK",
+          "startAt": "2027-01-01T02:00:00.000Z",
+          "date": "2027-01-01",
+          "time": "10:00",
+          "status": "scheduled",
+          "homeScore": null,
+          "awayScore": null,
+          "stage": "例行賽",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
+          "demo": false
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "source": "bdl-nba",
       "date": "2026-12-31",
-      "syncedAt": "2026-12-30T11:11:51.703Z",
+      "syncedAt": "2026-12-30T23:10:25.956Z",
       "events": [
         {
           "id": "bdl-nba:21718390",
@@ -26,7 +214,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -46,7 +234,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -66,7 +254,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -86,7 +274,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -106,7 +294,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -126,7 +314,7 @@
           "homeScore": null,
           "awayScore": null,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         }
       ]
@@ -135,7 +323,7 @@
       "schemaVersion": 1,
       "source": "bdl-nba",
       "date": "2026-12-30",
-      "syncedAt": "2026-12-30T11:11:51.703Z",
+      "syncedAt": "2026-12-30T23:10:25.956Z",
       "events": [
         {
           "id": "bdl-nba:21718381",
@@ -154,7 +342,7 @@
           "homeScore": 112,
           "awayScore": 111,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -174,7 +362,7 @@
           "homeScore": 102,
           "awayScore": 79,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -214,7 +402,7 @@
           "homeScore": 115,
           "awayScore": 99,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -234,7 +422,7 @@
           "homeScore": 104,
           "awayScore": 123,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -254,7 +442,7 @@
           "homeScore": 116,
           "awayScore": 104,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -274,7 +462,7 @@
           "homeScore": 132,
           "awayScore": 118,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -294,7 +482,7 @@
           "homeScore": 85,
           "awayScore": 128,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         },
         {
@@ -314,7 +502,7 @@
           "homeScore": 131,
           "awayScore": 113,
           "stage": "例行賽",
-          "updatedAt": "2026-12-30T11:11:51.703Z",
+          "updatedAt": "2026-12-30T23:10:25.956Z",
           "demo": false
         }
       ]
